@@ -1,1 +1,0 @@
-import{b as e}from"./index-Bm51D7aJ.js";var t=class extends e{async enable(){throw this.unimplemented(`Not implemented on web.`)}async disable(){throw this.unimplemented(`Not implemented on web.`)}};export{t as PrivacyScreenWeb};
